@@ -1,5 +1,5 @@
-public class IdadeInvalidaException extends Exception{
-    public IdadeInvalidaException(String mesage){
-        super(mesage);
+public class IdadeInvalidaException extends Exception {
+    public IdadeInvalidaException(String mensagem) {
+        super(mensagem);
     }
 }
